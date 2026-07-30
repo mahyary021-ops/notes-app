@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Notes App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-logo"></div>
+<div class="container">
+  <h1>Notes App</h1>
+
+  <input type="text" id="search-input" placeholder="Search notes..." oninput="renderNotes()">
+
+  <div class="new-note">
+    <input type="text" id="title-input" placeholder="Title">
+    <textarea id="content-input" placeholder="Write your note..."></textarea>
+    <button onclick="addNote()">Save Note</button>
+  </div>
+
+  <div id="notes-list"></div>
+  <p id="empty-msg" class="empty-msg" style="display:none;">No notes found.</p>
+</div>
+
+<footer class="footer">
+  <img src="logo.png" alt="logo" class="footer-logo">
+  <div class="footer-text">
+    <a href="https://www.linkedin.com/in/mahyar-yaghoobalipour-a56571177/" target="_blank" rel="noopener" class="footer-name">Mahyar Yaghoobalipour</a>
+    <a href="mailto:mahyary021@gmail.com" class="footer-email">mahyary021@gmail.com</a>
+  </div>
+  <img src="logo.png" alt="logo" class="footer-logo">
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
